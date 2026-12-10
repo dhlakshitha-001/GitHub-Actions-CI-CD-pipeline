@@ -32,7 +32,7 @@ def application_info():
         {
             "application": "GitHub Actions CI/CD Pipeline Demo",
             "description": "A Flask REST API for demonstrating CI/CD automation.",
-            "version": "1.0.0",
+            "version": "1.1.0",
             "technology": "Python Flask",
         }
     ), 200
