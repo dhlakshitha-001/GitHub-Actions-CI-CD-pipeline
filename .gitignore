@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project-specific local configuration
+.env.*
+!.env.example
+secrets/
+.secrets/
+*.pem
+*.key
+.DS_Store
